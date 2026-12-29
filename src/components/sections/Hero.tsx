@@ -72,7 +72,7 @@ export default function Hero({ dict }: { dict: Dictionary }) {
 
         <div className="w-full max-w-[280px] sm:max-w-[380px] lg:max-w-[520px] 2xl:max-w-[600px] min-[1920px]:max-w-[680px] min-[2060px]:max-w-[760px] lg:flex-1">
           <Image
-            src="/hero/profilePhoto.jpg"
+            src="/hero/mateusz-hero-photo.jpg"
             alt={dict.hero.photoAlt}
             width={640}
             height={640}
